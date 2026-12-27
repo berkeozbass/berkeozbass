@@ -11,7 +11,7 @@ Cybersecurity analyst and physics student at Ankara University. Since 2024 I've 
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
-| [Portfolio](https://github.com/berkeozbass/portfolio) | My personal site with a packet-inspector project view, Ctrl+K command palette and canvas effects ([live](https://berkeportfoliovercel.vercel.app)) | HTML, CSS, Vanilla JS | Live |
+| [Portfolio](https://github.com/berkeozbass/portfolio) | My personal site with a packet-inspector project view, Ctrl+K command palette and canvas effects ([live](https://berkeozbas.vercel.app)) | HTML, CSS, Vanilla JS | Live |
 | Cyberdeck Interface | Accessible showcase site for security researchers (WCAG AA, canvas rendering, no framework) | HTML5, Tailwind, Vanilla JS | Active |
 | OSINT Dashboard | Async metadata aggregator for public recon endpoints and DNS health checks | Python, asyncio, REST APIs | In development |
 | Password Manager | Command-line credential vault with local authenticated encryption | AES-256-GCM, Argon2id | In development |
