@@ -25,4 +25,4 @@ Cybersecurity analyst and physics student at Ankara University. Since 2024 I've 
 
 ## Contact
 
-🌐 [Portfolio](https://berkeportfoliovercel.vercel.app) · 🚀 [angoratech.me](https://angoratech.me)
+🌐 [Portfolio](https://berkeozbas.vercel.app) · 🚀 [angoratech.me](https://angoratech.me)
